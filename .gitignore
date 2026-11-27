@@ -1,3 +1,7 @@
 node_modules
 .wrangler
 .DS_Store
+
+# 수정 전 백업(로컬 보관용)
+_backup/
+*.pre-*

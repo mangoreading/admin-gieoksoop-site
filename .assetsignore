@@ -5,3 +5,6 @@ node_modules
 wrangler.jsonc
 package.json
 package-lock.json
+
+_backup
+폴더-안내.md
